@@ -11,7 +11,7 @@ ningún dato personal: el nombre, el sueldo y los gastos se ingresan en la app y
 | Pantalla | Para qué |
 |---|---|
 | Asistente | Arma todo desde cero: nombre, sueldo, cuentas fijas, deudas en cuotas, metas de ahorro y topes por categoría |
-| Inicio | Saludo, **cuánto puedes gastar hoy**, tu semana (racha y reto), consejos de ahorro, cómo se reparte la plata, cuentas por pagar |
+| Inicio | Corto por defecto: campo para anotar o dictar («3 lucas bodega»), **cuánto puedes gastar hoy**, un consejo, gastos rápidos y últimos gastos. El resto en «Ver más del mes»; «Personalizar inicio» elige qué se ve siempre. Guía «Tus primeros pasos» y recordatorio «¿Gastaste algo ayer?» |
 | + | Anotar un gasto en segundos |
 | Gastos | Lista por día y análisis (comparación con el mes anterior, categorías, medios de pago, 6 meses) |
 | Cuentas | Cuentas del mes, fijas, deudas y gastos adicionales |
@@ -22,6 +22,8 @@ ningún dato personal: el nombre, el sueldo y los gastos se ingresan en la app y
 | Buscar | Gastos → 🔍 Buscar: texto, fechas, categoría, medio de pago y montos |
 | Mis sueldos | Registro del sueldo de cada mes (pago, adelanto, bruto y descuentos) e historial |
 | Privacidad | 👁️ ocultar montos; PIN con desbloqueo por huella opcional. Es un candado de la pantalla: los datos siguen guardados sin cifrar en el teléfono |
+| Ajustes | Índice de 8 grupos, cada uno en su pantalla (Atrás vuelve al índice) |
+| Pantallas vacías | Explican qué hacer y traen un botón |
 | Actualizaciones | Llegan solas al volver a la app; también desde ⚙ → «Buscar actualización» |
 
 ## Instalar en el teléfono (Samsung Galaxy)

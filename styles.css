@@ -419,6 +419,83 @@ body.con-candado { overflow: hidden; }
 .cand-teclado .cand-face { font-size: 24px; }
 .cand-teclado button[data-act="pin-borrar"] { background: none; box-shadow: none; font-size: 24px; color: var(--suave); }
 
+/* ---------- v2.4: importar compras de Apple Pay ---------- */
+.btn-ap { margin: 0 0 12px; }
+.link.btn-ap { padding: 0 2px 10px; font-size: 14px; }
+.imp-fila { display: flex; gap: 10px; align-items: flex-start; padding: 10px 0; border-top: 1px solid var(--linea); }
+.imp-fila.falta select { border-color: var(--aviso); background: var(--aviso-bg); }
+.imp-check input { width: 22px; height: 22px; margin-top: 10px; accent-color: var(--acento); }
+.imp-datos { flex: 1; min-width: 0; }
+.imp-datos input, .imp-datos select { width: 100%; border: 1px solid var(--linea); background: var(--fondo); border-radius: 10px; padding: 8px 10px; min-height: 40px; -webkit-appearance: none; appearance: none; }
+.imp-datos input { font-weight: 600; }
+.imp-datos small { display: block; margin: 4px 2px 6px; }
+.imp-monto { white-space: nowrap; padding-top: 10px; }
+.guia ol { padding-left: 20px; margin: 4px 0 8px; font-size: 14px; line-height: 1.5; }
+.guia li { margin-bottom: 8px; }
+.guia code { background: var(--fondo); border: 1px solid var(--linea); border-radius: 6px; padding: 1px 6px; font-size: 13px; }
+
+/* ---------- v2.5: buzón automático ---------- */
+.buzon { margin: 4px 0 12px; }
+.ok-box { background: var(--acento-bg); border-radius: 14px; padding: 12px 14px; }
+.ok-box b { color: var(--acento); display: block; }
+.ok-box small { display: block; margin: 2px 0 10px; word-break: break-all; }
+.ok-box .fila2 .secundario { margin: 0; background: var(--card); }
+.buzon summary { font-size: 15px; }
+#f-buzon input { width: 100%; border: 1px solid var(--linea); background: var(--fondo); border-radius: 12px; padding: 11px 12px; margin-bottom: 8px; min-height: 44px; font-family: ui-monospace, Menlo, monospace; font-size: 15px; }
+.guia-ol { padding-left: 20px; font-size: 14px; line-height: 1.5; }
+.guia-ol li { margin-bottom: 6px; }
+i.revisar { font-style: normal; font-size: 11px; font-weight: 600; color: var(--aviso); background: var(--aviso-bg); border-radius: 6px; padding: 1px 6px; margin-left: 4px; vertical-align: 1px; }
+
+/* ---------- v2.6: anotar desde el Inicio ---------- */
+.anotar-inicio { padding: 10px 12px; }
+.anotar-inicio .frase { margin: 0 0 6px; }
+.fila-anotar { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.fila-anotar small { flex: 1; min-width: 0; }
+.fila-anotar small b { color: var(--texto); }
+
+/* ---------- v3.0: inicio por secciones, ajustes por grupos, guías ---------- */
+#vista.anim { animation: aparecer .22s ease-out; }
+@keyframes aparecer { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { #vista.anim { animation: none; } }
+.ver-mas-fila { display: flex; flex-direction: column; align-items: center; gap: 2px; margin: 2px 0 18px; }
+.ver-mas-fila .secundario { margin: 0; }
+.link.chico { font-size: 13px; padding: 6px 0 2px; text-align: center; width: 100%; }
+.mes-aviso { text-align: center; background: var(--acento-bg); color: var(--acento); }
+.mes-aviso b { text-decoration: underline; }
+
+/* primeros pasos */
+.primeros { padding-bottom: 8px; }
+.primeros .barra { margin: 2px 0 6px; }
+.paso-ini { display: flex; align-items: center; gap: 10px; width: 100%; padding: 9px 0; border-top: 1px solid var(--linea); font-size: 15px; text-align: left; }
+.paso-ini > span:nth-child(2) { flex: 1; }
+.paso-ini i { font-style: normal; color: var(--acento); font-size: 20px; }
+.paso-ini.hecho { color: var(--suave); text-decoration: line-through; }
+.paso-ini.hecho .check { background: var(--acento-2); border-color: var(--acento-2); }
+
+/* guías en pantallas vacías */
+.vacio-guia { text-align: center; padding: 18px 10px 10px; color: var(--suave); }
+.vacio-guia > span { display: block; font-size: 34px; margin-bottom: 6px; }
+.vacio-guia p { margin: 0 0 12px; font-size: 14.5px; line-height: 1.5; }
+.vacio-guia p b { color: var(--texto); }
+.vacio-guia.grande { padding: 40px 18px 20px; }
+.vacio-guia .primario { max-width: 260px; margin: 0 auto; }
+
+/* índice de ajustes */
+.aj-lista { display: flex; flex-direction: column; gap: 8px; margin-bottom: 8px; }
+.fila-aj { display: flex; align-items: center; gap: 14px; width: 100%; background: var(--card); border-radius: 16px; padding: 14px 16px; box-shadow: var(--sombra); margin-bottom: 10px; text-align: left; }
+.aj-lista .fila-aj { margin: 0; }
+.fila-aj > div { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.fila-aj b { font-size: 16px; font-weight: 600; }
+.fila-aj small { font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fila-aj i { font-style: normal; color: var(--suave); font-size: 22px; }
+.aj-ico { width: 38px; height: 38px; border-radius: 11px; background: var(--acento-bg); display: grid; place-items: center; font-size: 19px; flex: none; }
+.campo.switch small.det { display: block; color: var(--suave); font-size: 12.5px; margin-top: 1px; }
+
+/* letra un poco más grande en los textos más chicos */
+.tile small, .stats small, .graf .col span, .leyenda, .hero-pie { font-size: 12.5px; }
+.stats span, .tile span { font-size: 12.5px; }
+.fila2 > .campo { margin-top: 0 !important; }
+
 /* =====================================================================
    TEMA PALO ROSA (versión de Amanda). Reemplaza la paleta verde.
    Contraste: texto acento #9C4A64 sobre blanco ≈ 5,6:1; texto del hero #3D2230 sobre #E9C6CE ≈ 9:1.
